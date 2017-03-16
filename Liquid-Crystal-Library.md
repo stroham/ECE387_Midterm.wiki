@@ -5,5 +5,5 @@ lcd.setCursor() - set the position of where you want to start writing
 lcd.print() - prints characters on the screen  
 lcd.clear() - clears the screan and resets cursor to (0,0)  
 For more information on these functions and others check out the Arduino website!  
-[https://www.arduino.cc/en/Reference/LiquidCrystalConstructor](https://www.arduino.cc/en/Reference/LiquidCrystalConstructor)    
+[https://www.arduino.cc/en/Reference/LiquidCrystal](https://www.arduino.cc/en/Reference/LiquidCrystal)  
  
