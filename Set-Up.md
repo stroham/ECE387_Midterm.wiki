@@ -1,0 +1,4 @@
+![pic](http://mosaic.cnfolio.com/uploads/StudentProjectCN2012Journal08/LCD_diagram.jpg)  
+  
+For the game the LCD was set up very similar to the diagram above. Of course the Vcc and ground on the LCD are connected to 5V and ground on the Arduino. V0 is connected to a potentiometer so the contrast on the screen can be adjusted. The register select (RS) is connected to pin 12 to select data or signal. The enable (E) is connected to pin 12, read and write (RW) is connected to ground. D0-D7 on the LCD are the data pins used to communicate with the Arduino. In this case only 4 bits are needed so only 4 of them are connected to pins on the Arduino. The last Two pins on the LCD are + and - for the LED back light. These can be connected to power and ground with a 220ohm resistor to use the back light. Not shown in the picture is the push button. It is connected to one of the pins on the Arduino and to ground with a 220ohm resistor.          
+
